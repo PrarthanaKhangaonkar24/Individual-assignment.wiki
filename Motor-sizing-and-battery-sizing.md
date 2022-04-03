@@ -1,3 +1,5 @@
+### PRARTHANA KHANGAONKAR
+### ROLL NO 33
 ## MOTOR SIZING AND BATTERY SIZING
 TYPES OF FORCES | FORMULA|
 ----------------|--------|
@@ -54,10 +56,6 @@ Find the power requirements to run the equipment's given in the question.
 4.] 2 PIR Sensors.
  
       The PIR motion sensor can work with at least 5V. PIR sensor does not required external power supply as it connected to aurdino it takes the supply 
-      voltage of aurdino 5V as works progressively..
-      However, the voltage may not be enough for 
-      the L78L05 voltage regulator to work reliably depending on your power supply. The datasheet 
-      indicates that the dropout voltage is about ~1.7V to ~2.0V. Therefore, the PIR motion sensor's 
-      minimum voltage of about ~6.7V to ~7.0V is needed.
-
+      voltage of aurdino 5V as works progressively.
+    
 
