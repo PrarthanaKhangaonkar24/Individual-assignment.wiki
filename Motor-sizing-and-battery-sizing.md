@@ -34,9 +34,7 @@ Choose adapter of a system which has a following component
 *Aurdino UNO (A Tmega 328P)
 
 *2 PIR sensors
-Find the power requirements to run the equipment's given in the question.
-
-1.] Three Servo Motors (Tower Pro SG-90).
+1. Three servo motors(Tower Pro SG-90) 
 
      550*3 = 1650 mili amps or 2.75A at 5 volt. We need at least a 5v 2 amp supply.
      2A depending on how much torque is needed. But if you want the full potential power, 
@@ -50,12 +48,12 @@ Find the power requirements to run the equipment's given in the question.
 
 3.] Arduino Uno (AT mega 328P).
 
-     The current consumption in Arduino Uno (AT mega 328P) is about 26uA at 5V and 21uA at 3.3V.
-     The current consumption in mA is 40mA at 5V and 50mA at 3.3V.
+     The current consumption in Arduino Uno (AT mega 328P) is about 26uA, 40mA at 5V and 21uA , 50mA at 3.3V.
 
 4.] 2 PIR Sensors.
  
-      The PIR motion sensor can work with at least 5V. PIR sensor does not required external power supply as it connected to aurdino it takes the supply 
-      voltage of aurdino 5V as works progressively.
-    
-
+      The PIR motion sensor can work with at least 5V. it is connected to aurdino so it does not require external supply
+      However, the voltage may not be enough for 
+      the L78L05 voltage regulator to work reliably depending on your power supply. The datasheet 
+      indicates that the dropout voltage is about ~1.7V to ~2.0V. Therefore, the PIR motion sensor's 
+      minimum voltage of about ~6.7V to ~7.0V is needed.
