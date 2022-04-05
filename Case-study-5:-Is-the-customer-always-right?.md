@@ -1,5 +1,5 @@
 # Ethical assignment 1
-### Prarthana A Khnagaonkar 
+### Prarthana A Khangaonkar 
 ### Team no: G11
 ### Roll no : 733
 
